@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Lívia ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen">
+        <button id="start-btn">aperte em mim</button>
+    </div>
+
+    <div id="intro-container" class="hidden">
+        <span id="poem-text"></span><span class="cursor" id="main-cursor">|</span>
+    </div>
+
+    <div id="error-popup" class="hidden">
+        <div class="popup-content">
+            <h2 class="error-title">⚠ SYSTEM.FATAL_ERROR</h2>
+            <p>Falha crítica ao processar "sentimentos_reais.sys".<br>A página parou de responder.</p>
+            <button id="reload-btn">Recarregar Página</button>
+        </div>
+    </div>
+
+    <div id="heart-container" class="hidden">
+        <div id="center-message"><span id="final-text"></span><span class="cursor hidden" id="final-cursor">|</span></div>
+    </div>
+
+    <audio id="audio-typing" src="typing.mp3" loop></audio>
+    <audio id="audio-melody" src="melodia.mp3" loop></audio>
+    <audio id="audio-key" src="tecla.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

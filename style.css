@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #050508;
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace; 
+    overflow: hidden;
+}
+
+/* --- TELA INICIAL --- */
+#start-screen {
+    position: absolute;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    background-color: #050508;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 200; /* Fica acima de tudo */
+}
+
+#start-btn {
+    background: transparent;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    padding: 15px 30px;
+    font-size: clamp(1.2rem, 4vw, 1.8rem);
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+#start-btn:hover {
+    background: #ffffff;
+    color: #050508;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+}
+
+/* Poema Inicial Responsivo */
+#intro-container {
+    font-size: clamp(1.2rem, 5vw, 1.8rem); 
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+    line-height: 1.5;
+    color: #ffffff; 
+}
+
+#main-cursor { color: #ffffff; }
+
+.cursor { animation: blink 0.8s infinite; }
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.glitch {
+    color: #ff4444 !important;
+    text-shadow: 2px 2px #00ffff, -2px -2px #ff00ff !important;
+    animation: shake 0.2s infinite;
+}
+
+@keyframes shake {
+    0% { transform: translate(1px, 1px) rotate(0deg); }
+    25% { transform: translate(-1px, -2px) rotate(-1deg); }
+    50% { transform: translate(-3px, 0px) rotate(1deg); }
+    75% { transform: translate(2px, 2px) rotate(0deg); }
+    100% { transform: translate(1px, -1px) rotate(0deg); }
+}
+
+/* Pop-up Responsivo */
+#error-popup {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: #111;
+    border: 2px solid #ff4444;
+    width: 90%;
+    max-width: 450px;
+    padding: clamp(20px, 5vw, 40px);
+    border-radius: 8px;
+    text-align: center;
+    z-index: 100;
+    box-shadow: 0 0 30px rgba(255, 68, 68, 0.4);
+}
+
+.error-title {
+    color: #ff4444;
+    margin-bottom: 15px;
+    font-size: clamp(1.2rem, 5vw, 1.5rem);
+}
+
+#error-popup p {
+    color: #ddd;
+    margin-bottom: 25px;
+    font-size: clamp(0.9rem, 4vw, 1.1rem);
+    line-height: 1.4;
+}
+
+#reload-btn {
+    background: #ff4444;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.2s;
+    width: 100%; 
+}
+
+#reload-btn:hover {
+    background: #cc0000;
+    transform: scale(1.02);
+}
+
+.hidden { display: none !important; }
+
+/* Container do Coração */
+#heart-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Frases do Contorno - Neon Vermelho e Dinâmico */
+.heart-phrase {
+    position: absolute;
+    color: #ff0000; 
+    font-size: clamp(9px, 2.5vw, 13px); 
+    font-weight: bold;
+    white-space: nowrap;
+    text-shadow: 0 0 8px rgba(255, 0, 0, 0.8), 0 0 12px rgba(255, 0, 0, 0.6); 
+    transform: translate(-50%, -50%); 
+}
+
+/* Mensagem Central Neon Vermelho Responsiva */
+#center-message {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: clamp(2rem, 8vw, 3.5rem); 
+    font-weight: bold;
+    color: #ffffff; 
+    text-shadow: 0 0 15px #ff0000, 0 0 30px #ff0000, 0 0 50px #ff0000; 
+    z-index: 10;
+    white-space: nowrap;
+}
+
+#final-cursor { color: #ff0000; }
